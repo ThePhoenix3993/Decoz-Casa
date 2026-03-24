@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decoz Casa | Legacy Luxury Meets Intelligent Design</title>
+    <meta name="description" content="An ultra-luxury e-commerce website for premium homes. Discover intelligent design and legacy luxury furnishing.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.35/dist/lenis.min.js"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Material Symbols -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="loading">
+
+
+    <!-- Cinematic Intro Loader -->
+    <div id="loader">
+        <div class="loader-bg"></div>
+        <div class="loader-text">
+            <span class="word">Crafted</span>
+            <span class="word">for</span>
+            <span class="word">Generations</span>
+        </div>
+        <div class="loader-progress"></div>
+    </div>
+
+
+
+    <!-- Navigation -->
+    <nav class="premium-nav">
+        <div class="nav-left">
+            <a href="#" class="nav-link hover-sound" data-cursor="hover">Collections</a>
+            <a href="#" class="nav-link hover-sound" data-cursor="hover">Heritage</a>
+        </div>
+        <div class="nav-logo">
+            <h1 data-cursor="logo">DECOZ CASA</h1>
+            <p>THE FURNISHING MALL</p>
+        </div>
+        <div class="nav-right">
+            <a href="#" class="nav-link icon-link hover-sound" data-cursor="hover">
+                <span class="material-symbols-outlined">search</span>
+            </a>
+            <a href="#" class="nav-link icon-link wishlist-btn hover-sound" data-cursor="hover">
+                <span class="material-symbols-outlined wishlist-icon">favorite</span>
+                <span class="wishlist-liquid"></span>
+            </a>
+            <a href="#" class="nav-link icon-link cart-btn hover-sound" data-cursor="hover">
+                <span class="material-symbols-outlined">shopping_bag</span>
+                <span class="cart-count">0</span>
+            </a>
+            <a href="#" class="nav-link login-btn hover-sound" data-cursor="hover">Client Portal</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg-container">
+                <div class="hero-fabric-overlay"></div>
+                <img src="assets/hero_background_fabric.png" alt="Flowing Silk" class="hero-bg-img" id="hero-bg">
+            </div>
+            
+            <div class="hero-content">
+                <div class="hero-text-wrap">
+                    <h2 class="cinematic-title split-text">Intelligence in Every Thread</h2>
+                </div>
+                <div class="hero-text-wrap">
+                    <p class="cinematic-subtitle">Elevate your sanctum with legacy luxury</p>
+                </div>
+                <div class="hero-cta-wrap">
+                    <button class="luxury-btn hover-sound" data-cursor="hover">
+                        <span>Explore The Grandeur</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Storytelling Scene 1: Fabric Texture -->
+        <section class="scene scene-1" id="scene-1">
+            <div class="scene-image-wrapper">
+                <img src="assets/dark_luxury_fabric_texture.png" alt="Sensuous Fabric Texture" class="parallax-img">
+                <div class="scene-overlay"></div>
+            </div>
+            <div class="scene-content" data-cursor="text">
+                <h3 class="scene-title">ACT I: THE TOUCH</h3>
+                <p class="scene-desc">Immerse yourself in textures born from time. Crafted meticulously by artisans whose hands hold the secrets of centuries.</p>
+                <div class="trust-badge">Serving Premium Homes Since 1985</div>
+            </div>
+        </section>
+
+        <!-- Storytelling Scene 2: Bedroom Reveal -->
+        <section class="scene scene-2" id="scene-2">
+            <div class="scene-image-wrapper">
+                <img src="assets/cinematic_luxury_bedroom.png" alt="Cinematic Bedroom" class="parallax-img">
+                <div class="scene-overlay"></div>
+            </div>
+            <div class="scene-content right-align" data-cursor="text">
+                <h3 class="scene-title">ACT II: THE SANCTUM</h3>
+                <p class="scene-desc">A sanctuary tailored for the visionary. Let intelligent orchestration and dynamic shadows redefine your resting moments.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Product Experience (Scene 3 & 4) -->
+        <section class="product-showcase">
+            <div class="showcase-header">
+                <h2>THE HIGHLIGHT ELEGANCE</h2>
+                <p>Limited Edition Masterpieces</p>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-cursor="product">
+                    <div class="product-image-container">
+                        <img src="assets/product_detail_zoom.png" alt="Charcoal Fineweave" class="product-img">
+                        <div class="fabric-ripple"></div>
+                        <div class="scarcity-tag">Only 12 pieces left</div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Charcoal Fineweave Collection</h4>
+                        <p class="price">₹1,25,000</p>
+                        <div class="product-actions">
+                            <span class="material-symbols-outlined wishlist-trigger hover-sound">favorite</span>
+                            <button class="add-to-cart-btn hover-sound">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Expanded Detail View (Hidden by default) -->
+                    <div class="product-expanded-view">
+                        <div class="expanded-content">
+                            <span class="material-symbols-outlined close-expanded hover-sound">close</span>
+                            <div class="expanded-grid">
+                                <div class="expanded-visual">
+
+                                    <button class="spin-360-btn hover-sound"><span class="material-symbols-outlined">rotate_right</span></button>
+                                    <img src="assets/product_detail_zoom.png" class="zoom-target" alt="Zoom Detail">
+                                </div>
+                                <div class="expanded-details">
+                                    <h3>Charcoal Fineweave Collection</h3>
+                                    <p class="prestige-tag">Most loved by premium homes</p>
+                                    <p class="expanded-desc">An amalgamation of deep shadow aesthetic and liquid softness. The golden thread weave captures ambient light, ensuring a dynamic room presence.</p>
+                                    <ul class="features">
+                                        <li><span class="material-symbols-outlined">auto_awesome</span> Smart Fabric Tech</li>
+                                        <li><span class="material-symbols-outlined">diamond</span> Pure Cashmere Blend</li>
+                                        <li><span class="material-symbols-outlined">verified</span> Lifetime Warranty</li>
+                                    </ul>
+                                    <div class="expanded-actions">
+                                        <button class="add-to-cart-btn hover-sound"><span class="material-symbols-outlined">shopping_cart</span> Add to Cart</button>
+                                        <button class="order-now-btn hover-sound"><span class="material-symbols-outlined">flash_on</span> Order Now</button>
+                                        <span class="material-symbols-outlined wishlist-trigger hover-sound wishlist-expand">favorite</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-cursor="product">
+                    <div class="product-image-container">
+                        <img src="assets/dark_luxury_fabric_texture.png" alt="Crimson Silk" class="product-img">
+                        <div class="fabric-ripple"></div>
+                        <div class="scarcity-tag">Only 4 pieces left</div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Royal Crimson Silk Drape</h4>
+                        <p class="price">₹85,000</p>
+                        <div class="product-actions">
+                            <span class="material-symbols-outlined wishlist-trigger hover-sound">favorite</span>
+                            <button class="add-to-cart-btn hover-sound">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Expanded Detail View -->
+                    <div class="product-expanded-view">
+                        <div class="expanded-content">
+                            <span class="material-symbols-outlined close-expanded hover-sound">close</span>
+                            <div class="expanded-grid">
+                                <div class="expanded-visual">
+
+                                    <button class="spin-360-btn hover-sound"><span class="material-symbols-outlined">rotate_right</span></button>
+                                    <img src="assets/dark_luxury_fabric_texture.png" class="zoom-target" alt="Zoom Detail">
+                                </div>
+                                <div class="expanded-details">
+                                    <h3>Royal Crimson Silk Drape</h3>
+                                    <p class="prestige-tag">Elegance meets intensity</p>
+                                    <p class="expanded-desc">Draped richly in crimson hues, this silk texture evokes profound emotions of royalty, bringing an unmatched boldness to any sanctum.</p>
+                                    <ul class="features">
+                                        <li><span class="material-symbols-outlined">auto_awesome</span> 100% Pure Mulberry Silk</li>
+                                        <li><span class="material-symbols-outlined">diamond</span> Intricate Weaving</li>
+                                        <li><span class="material-symbols-outlined">verified</span> 10-Year Warranty</li>
+                                    </ul>
+                                    <div class="expanded-actions">
+                                        <button class="add-to-cart-btn hover-sound"><span class="material-symbols-outlined">shopping_cart</span> Add to Cart</button>
+                                        <button class="order-now-btn hover-sound"><span class="material-symbols-outlined">flash_on</span> Order Now</button>
+                                        <span class="material-symbols-outlined wishlist-trigger hover-sound wishlist-expand">favorite</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-cursor="product">
+                    <div class="product-image-container">
+                        <img src="assets/cinematic_luxury_bedroom.png" alt="Azure Velvet" class="product-img">
+                        <div class="fabric-ripple"></div>
+                        <div class="scarcity-tag">Only 2 pieces left</div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Azure Velvet Tufted Sofa</h4>
+                        <p class="price">₹2,50,000</p>
+                        <div class="product-actions">
+                            <span class="material-symbols-outlined wishlist-trigger hover-sound">favorite</span>
+                            <button class="add-to-cart-btn hover-sound">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Expanded Detail View -->
+                    <div class="product-expanded-view">
+                        <div class="expanded-content">
+                            <span class="material-symbols-outlined close-expanded hover-sound">close</span>
+                            <div class="expanded-grid">
+                                <div class="expanded-visual">
+                                    <div class="rotation-hint">Drag or use button for 360°</div>
+                                    <button class="spin-360-btn hover-sound"><span class="material-symbols-outlined">rotate_right</span></button>
+                                    <img src="assets/cinematic_luxury_bedroom.png" class="zoom-target" alt="Zoom Detail">
+                                </div>
+                                <div class="expanded-details">
+                                    <h3>Azure Velvet Tufted Sofa</h3>
+                                    <p class="prestige-tag">A masterpiece of comfort</p>
+                                    <p class="expanded-desc">Crafted precisely for individuals seeking grand leisure. It seamlessly integrates timeless Chesterfield tufting with modern depth.</p>
+                                    <ul class="features">
+                                        <li><span class="material-symbols-outlined">auto_awesome</span> Ultra-Plush Cushions</li>
+                                        <li><span class="material-symbols-outlined">diamond</span> Mahogony Wood Frame</li>
+                                        <li><span class="material-symbols-outlined">verified</span> Lifetime Warranty</li>
+                                    </ul>
+                                    <div class="expanded-actions">
+                                        <button class="add-to-cart-btn hover-sound"><span class="material-symbols-outlined">shopping_cart</span> Add to Cart</button>
+                                        <button class="order-now-btn hover-sound"><span class="material-symbols-outlined">flash_on</span> Order Now</button>
+                                        <span class="material-symbols-outlined wishlist-trigger hover-sound wishlist-expand">favorite</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-cursor="product">
+                    <div class="product-image-container">
+                        <img src="assets/hero_background_fabric.png" alt="Ivory Minimalist Armchair" class="product-img">
+                        <div class="fabric-ripple"></div>
+                        <div class="scarcity-tag">Only 8 pieces left</div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Ivory Minimalist Armchair</h4>
+                        <p class="price">₹1,10,000</p>
+                        <div class="product-actions">
+                            <span class="material-symbols-outlined wishlist-trigger hover-sound">favorite</span>
+                            <button class="add-to-cart-btn hover-sound">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Expanded Detail View -->
+                    <div class="product-expanded-view">
+                        <div class="expanded-content">
+                            <span class="material-symbols-outlined close-expanded hover-sound">close</span>
+                            <div class="expanded-grid">
+                                <div class="expanded-visual">
+                                    <div class="rotation-hint">Drag or use button for 360°</div>
+                                    <button class="spin-360-btn hover-sound"><span class="material-symbols-outlined">rotate_right</span></button>
+                                    <img src="assets/hero_background_fabric.png" class="zoom-target" alt="Zoom Detail">
+                                </div>
+                                <div class="expanded-details">
+                                    <h3>Ivory Minimalist Armchair</h3>
+                                    <p class="prestige-tag">Simplicity as the ultimate luxury</p>
+                                    <p class="expanded-desc">Stripped down to essential curves, this armchair balances posture and comfort flawlessly while brightening any room space.</p>
+                                    <ul class="features">
+                                        <li><span class="material-symbols-outlined">auto_awesome</span> Ergonomic Design</li>
+                                        <li><span class="material-symbols-outlined">diamond</span> Premium Linen</li>
+                                        <li><span class="material-symbols-outlined">verified</span> 5-Year Warranty</li>
+                                    </ul>
+                                    <div class="expanded-actions">
+                                        <button class="add-to-cart-btn hover-sound"><span class="material-symbols-outlined">shopping_cart</span> Add to Cart</button>
+                                        <button class="order-now-btn hover-sound"><span class="material-symbols-outlined">flash_on</span> Order Now</button>
+                                        <span class="material-symbols-outlined wishlist-trigger hover-sound wishlist-expand">favorite</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Future Features Section -->
+        <section class="ai-features-section">
+            <div class="ambient-glow"></div>
+            <div class="ai-container">
+                <div class="ai-text">
+                    <h2>INTELLIGENT DESIGN. LITERALLY.</h2>
+                    <p>Experience the future of spatial styling with our proprietary AI tools.</p>
+                </div>
+                
+                <div class="ai-cards-grid">
+                    <div class="ai-card" data-cursor="hover">
+                        <span class="material-symbols-outlined ai-icon">memory</span>
+                        <h3>Smart Stylist</h3>
+                        <p>Describe your room’s aura in a sentence. Our AI curates the perfect ensemble.</p>
+                        <div class="ai-card-glow"></div>
+                    </div>
+                    <div class="ai-card" data-cursor="hover">
+                        <span class="material-symbols-outlined ai-icon">view_in_ar</span>
+                        <h3>Virtual Room Mapping</h3>
+                        <p>Upload your space. Watch our fabrics drape over your existing furniture with stunning realism.</p>
+                        <div class="ai-card-glow"></div>
+                    </div>
+                    <div class="ai-card" data-cursor="hover">
+                        <span class="material-symbols-outlined ai-icon">shopping_cart_checkout</span>
+                        <h3>Predictive Curation</h3>
+                        <p>Our intelligence anticipates your complementary needs prior to checkout.</p>
+                        <div class="ai-card-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>DECOZ CASA</h2>
+                    <p>Legacy Luxury Meets Intelligent Design</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Explore</h4>
+                        <a href="#">Showroom</a>
+                        <a href="#">Collections</a>
+                        <a href="#">The Art of Weave</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Assistance</h4>
+                        <a href="#">Client Services</a>
+                        <a href="#">Bespoke Requests</a>
+                        <a href="#">Care Guide</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Decoz Casa. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Portals -->
+        <div class="portal-overlay"></div>
+
+        <!-- Cart Portal -->
+        <div class="side-portal cart-portal">
+            <div class="portal-header">
+                <h2>Your Sanctum</h2>
+                <span class="material-symbols-outlined close-portal hover-sound">close</span>
+            </div>
+            <div class="portal-content cart-items-container">
+                <!-- Items via JS -->
+            </div>
+            <div class="portal-footer">
+                <div class="portal-total">
+                    <span>Total:</span>
+                    <span class="cart-total-price">₹0</span>
+                </div>
+                <button class="portal-checkout-btn hover-sound">Proceed to Checkout</button>
+            </div>
+        </div>
+
+        <!-- Wishlist Portal -->
+        <div class="side-portal wishlist-portal">
+            <div class="portal-header">
+                <h2>Your Desires</h2>
+                <span class="material-symbols-outlined close-portal hover-sound">close</span>
+            </div>
+            <div class="portal-content wishlist-items-container">
+                <!-- Items via JS -->
+            </div>
+        </div>
+
+        <!-- Client Portal -->
+        <div class="side-portal client-portal">
+            <div class="portal-header">
+                <h2>Client Portal</h2>
+                <span class="material-symbols-outlined close-portal hover-sound">close</span>
+            </div>
+            <div class="portal-content">
+                <div class="auth-form-container">
+                    <p style="color:var(--color-text-muted); margin-bottom:20px;">Access your bespoke requests and heritage orders.</p>
+                    <input type="text" placeholder="Email / Client ID" class="luxury-input">
+                    <input type="password" placeholder="Password" class="luxury-input">
+                    <button class="portal-checkout-btn hover-sound" style="margin-top:20px; width:100%;">Enter Sanctum</button>
+                    <p class="auth-hint">Or <a href="#">request access</a> for new clientele.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
